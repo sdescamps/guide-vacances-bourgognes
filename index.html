@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guide de Vacances - Bourgogne</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <script src="data/tab1.js"></script>
+    <script src="data/tab2.js"></script>
+    <script src="data/marches.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<div class="overlay">
+
+<h1>🏡 Guide de Vacances</h1>
+
+<h2>Vandenesse-en-Auxois</h2>
+
+<p>
+
+1 Chemin du Lac
+
+21320 Vandenesse-en-Auxois
+
+</p>
+
+<a href="#planning" class="btn">
+
+Découvrir le séjour
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<nav>
+
+<ul>
+
+<li><a href="#planning">📅 Planning</a></li>
+
+<li><a href="#tab1">🚗 -45 min</a></li>
+
+<li><a href="#tab2">🗺️ 45 à 75 min</a></li>
+
+<li><a href="#marches">🛒 Marchés</a></li>
+
+<li><a href="#infos">ℹ️ Conseils</a></li>
+
+</ul>
+
+</nav>
+
+<main>
+
+<section id="planning">
+
+<h2>
+
+📅 Planning conseillé sur 6 jours
+
+</h2>
+
+<div class="planning">
+
+<div class="day">
+
+<h3>Jour 1</h3>
+
+<p>
+
+🏰 Châteauneuf-en-Auxois
+
+<br>
+
+🚶 Canal de Bourgogne
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>Jour 2</h3>
+
+<p>
+
+🦁 Parc de l'Auxois
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>Jour 3</h3>
+
+<p>
+
+🍷 Beaune
+
+<br>
+
+✈ Château de Savigny
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>Jour 4</h3>
+
+<p>
+
+⚔ MuséoParc Alésia
+
+<br>
+
+🌿 Abbaye de Fontenay
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>Jour 5</h3>
+
+<p>
+
+🏛 Dijon
+
+<br>
+
+🌳 Parc de la Colombière
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>Jour 6</h3>
+
+<p>
+
+🚣 Grottes de Bèze
+
+ou
+
+🎢 une activité de Tab2
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="infos">
+
+<h2>
+
+⭐ Recommandations
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>👨‍👩‍👧‍👦 Famille</h3>
+
+<ul>
+
+<li>Départ avant 9h30</li>
+
+<li>Prévoir de l'eau</li>
+
+<li>Casquettes</li>
+
+<li>Chaussures confortables</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🧺 Pique-nique</h3>
+
+<ul>
+
+<li>Parc de l'Auxois</li>
+
+<li>Abbaye de Fontenay</li>
+
+<li>Réservoir de Cercey</li>
+
+<li>Parc Colombière</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🌧 Mauvais temps</h3>
+
+<ul>
+
+<li>MuséoParc Alésia</li>
+
+<li>Grottes de Bèze</li>
+
+<li>Cassissium</li>
+
+<li>Musée Buffon</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tab1">
+
+<h2>
+
+🚗 Activités à moins de 45 minutes
+
+</h2>
+
+<input
+
+type="text"
+
+id="searchTab1"
+
+placeholder="Rechercher une activité..."
+
+>
+
+<div id="tab1Container">
+
+</div>
+
+</section>
+
+<section id="tab2">
+
+<h2>
+
+🗺️ Activités entre 45 min et 1h15
+
+</h2>
+
+<input
+
+type="text"
+
+id="searchTab2"
+
+placeholder="Rechercher une activité..."
+
+>
+
+<div id="tab2Container">
+
+</div>
+
+</section>
+
+<section id="marches">
+
+<h2>
+
+🛒 Les marchés
+
+</h2>
+
+<div id="marchesContainer">
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+
+Guide réalisé avec ❤️
+
+pour votre semaine en Bourgogne.
+
+</p>
+
+<button id="printBtn">
+
+🖨 Imprimer en PDF
+
+</button>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
